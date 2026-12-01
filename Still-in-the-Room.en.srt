@@ -1,0 +1,387 @@
+1
+00:00:00,910 --> 00:00:03,886
+Nora: If you move the lighthouse again, I'm naming it after you.
+
+2
+00:00:04,662 --> 00:00:07,603
+Eli: Eli's Extremely Movable Lighthouse. I'd visit.
+
+3
+00:00:08,378 --> 00:00:12,624
+Nora: Nine o'clock? I got forty minutes before my sister needs the laptop.
+
+4
+00:00:13,399 --> 00:00:15,478
+Eli: Nine. Save me the stupid little boat.
+
+5
+00:00:16,253 --> 00:00:18,141
+Nora: It's a tugboat. Show some respect.
+
+6
+00:00:20,580 --> 00:00:21,361
+Nora: Still coming?
+
+7
+00:00:22,736 --> 00:00:25,880
+Nora: Hey, I saw you online. I can wait five more minutes.
+
+8
+00:00:26,656 --> 00:00:30,090
+Nora: Actually, I have to give the laptop back. I'll upload the map.
+
+9
+00:00:31,856 --> 00:00:35,601
+Eli: Oh no. I picked up a shift and forgot to tell you. You still there?
+
+10
+00:00:36,376 --> 00:00:37,009
+Nora: Tomorrow.
+
+11
+00:00:40,580 --> 00:00:43,781
+Eli: You survived building the dock without me. Incredible.
+
+12
+00:00:44,556 --> 00:00:45,773
+Nora: Is that meant to be funny?
+
+13
+00:00:46,548 --> 00:00:49,767
+Eli: The dock part was. I wasn't joking about missing it.
+
+14
+00:00:50,543 --> 00:00:53,568
+Nora: I kept my evening clear. Then I felt stupid sitting there.
+
+15
+00:00:54,343 --> 00:00:57,250
+Eli: Yeah. I see how that sounded. Can we talk later?
+
+16
+00:01:00,910 --> 00:01:02,608
+Ben: Hey. Did you two start another map?
+
+17
+00:01:03,383 --> 00:01:06,208
+Eli: The one with the lighthouse? We used the old build.
+
+18
+00:01:06,983 --> 00:01:09,157
+Ben: I know. My half-finished bridge is still in it.
+
+19
+00:01:09,932 --> 00:01:12,057
+Eli: I figured you were busy with your course.
+
+20
+00:01:12,832 --> 00:01:16,153
+Ben: Ask me next time? Seeing the screenshots later felt pretty bad.
+
+21
+00:01:20,580 --> 00:01:23,055
+Nora: Ben, I'm sorry you felt like a spare part.
+
+22
+00:01:23,670 --> 00:01:25,710
+Ben: Wait. That's exactly what I said to Eli.
+
+23
+00:01:26,325 --> 00:01:29,264
+Eli: I sent her the message. I thought she'd know what to say.
+
+24
+00:01:29,879 --> 00:01:31,064
+Ben: You sent her a screenshot?
+
+25
+00:01:32,329 --> 00:01:32,910
+Eli: Yeah.
+
+26
+00:01:33,525 --> 00:01:36,674
+Ben: I said that to you. I wasn't ready for everyone to hear it.
+
+27
+00:01:40,580 --> 00:01:42,012
+Eli: Can you pick up for a second?
+
+28
+00:01:42,787 --> 00:01:44,534
+Ben: I don't want to do a call right now.
+
+29
+00:01:45,309 --> 00:01:48,618
+Eli: Okay. I told myself I was helping, but I should've asked you.
+
+30
+00:01:49,733 --> 00:01:51,412
+Ben: I would've said no. That's the point.
+
+31
+00:01:52,688 --> 00:01:55,362
+Eli: I hear you. I'm going to give you some space.
+
+32
+00:02:00,910 --> 00:02:03,129
+Nora: I couldn't figure out why your dot was green.
+
+33
+00:02:03,904 --> 00:02:08,455
+Eli: I checked the app during my break. I saw the game channel and missed your message.
+
+34
+00:02:09,230 --> 00:02:11,051
+Nora: I thought you were choosing to ignore me.
+
+35
+00:02:11,826 --> 00:02:15,448
+Eli: I get it. Next time I know I'm late, I'll send one line.
+
+36
+00:02:20,580 --> 00:02:23,737
+Nora: If you don't show after ten minutes, I'm starting without you.
+
+37
+00:02:24,352 --> 00:02:27,673
+Eli: Honestly? Please do. Waiting makes the whole thing worse.
+
+38
+00:02:28,288 --> 00:02:30,102
+Nora: Also, your joke was terrible.
+
+39
+00:02:30,717 --> 00:02:31,748
+Eli: The dock joke?
+
+40
+00:02:32,363 --> 00:02:35,961
+Nora: The lighthouse joke was worse. I'm furious that it made me laugh.
+
+41
+00:02:37,076 --> 00:02:37,911
+Eli: That's fair.
+
+42
+00:02:40,910 --> 00:02:44,025
+Nora: I deleted the screenshot. Do you want me to stay out of it?
+
+43
+00:02:44,800 --> 00:02:48,093
+Ben: Mostly I want to know I can say something once, to one person.
+
+44
+00:02:48,868 --> 00:02:49,942
+Nora: Yeah. You can.
+
+45
+00:02:50,717 --> 00:02:52,099
+Ben: Would you still show me the dock?
+
+46
+00:02:52,874 --> 00:02:55,194
+Nora: Sure. Wait till you see where I put your bridge.
+
+47
+00:03:00,580 --> 00:03:01,382
+Ben: You finished it?
+
+48
+00:03:01,997 --> 00:03:04,274
+Nora: I tried. The middle's still all yours.
+
+49
+00:03:04,890 --> 00:03:06,399
+Ben: So it's a bridge with a hole in it.
+
+50
+00:03:07,014 --> 00:03:09,221
+Nora: It's a bridge with creative opportunities.
+
+51
+00:03:09,836 --> 00:03:12,407
+Ben: That line almost got you kicked off the project.
+
+52
+00:03:13,022 --> 00:03:14,364
+Nora: Almost. I'll take it.
+
+53
+00:03:20,580 --> 00:03:24,068
+Eli: Can I ask if we're okay, or is that too much right now?
+
+54
+00:03:24,843 --> 00:03:26,185
+Ben: We're talking. That's something.
+
+55
+00:03:26,960 --> 00:03:30,321
+Eli: Okay. I'm sorry I forwarded it. I won't do it again.
+
+56
+00:03:31,097 --> 00:03:33,518
+Ben: Thanks. Next time, ask if I want your help first.
+
+57
+00:03:34,794 --> 00:03:35,713
+Eli: I can do that.
+
+58
+00:03:40,910 --> 00:03:42,686
+Nora: Can I ask you something a little awkward?
+
+59
+00:03:43,461 --> 00:03:44,397
+Eli: You can ask.
+
+60
+00:03:45,173 --> 00:03:49,067
+Nora: Sometimes I wonder if we're flirting. I can't tell if it's just me.
+
+61
+00:03:50,832 --> 00:03:53,366
+Eli: I like talking to you. For me, it's friendship.
+
+62
+00:03:54,141 --> 00:03:56,808
+Nora: Oh. Okay. Thanks for actually answering.
+
+63
+00:04:00,580 --> 00:04:01,752
+Eli: Do you want me to go?
+
+64
+00:04:02,368 --> 00:04:05,184
+Nora: No. Give me a second. I feel a little embarrassed.
+
+65
+00:04:05,799 --> 00:04:06,874
+Eli: Okay. I'm here.
+
+66
+00:04:07,489 --> 00:04:10,471
+Nora: Can we skip tomorrow's call? I think I need a night off.
+
+67
+00:04:12,076 --> 00:04:12,920
+Eli: Of course.
+
+68
+00:04:13,535 --> 00:04:15,626
+Nora: I'll message when I feel like it again.
+
+69
+00:04:20,580 --> 00:04:23,014
+Eli: I've got half an hour if anyone wants to build.
+
+70
+00:04:23,790 --> 00:04:25,210
+Ben: I'm around. Is Nora coming?
+
+71
+00:04:25,986 --> 00:04:29,010
+Eli: She's taking tonight off. You'll have to settle for me.
+
+72
+00:04:29,786 --> 00:04:31,428
+Ben: Okay. Can we do the bridge first?
+
+73
+00:04:32,203 --> 00:04:36,538
+Eli: Yes. But I'm declining responsibility for whatever goes in the water.
+
+74
+00:04:40,910 --> 00:04:42,062
+Ben: Pass me one more plank.
+
+75
+00:04:42,677 --> 00:04:43,978
+Eli: That was the last one.
+
+76
+00:04:44,594 --> 00:04:45,824
+Ben: Then what's that in your hand?
+
+77
+00:04:46,439 --> 00:04:48,597
+Eli: My personal, emergency plank.
+
+78
+00:04:49,212 --> 00:04:50,644
+Ben: Eli, you're standing over the hole.
+
+79
+00:04:51,259 --> 00:04:53,351
+Eli: Then I think we've found the emergency.
+
+80
+00:04:53,966 --> 00:04:54,841
+Ben: Give me the plank.
+
+81
+00:05:00,580 --> 00:05:02,258
+Nora: Is the stupid little boat still there?
+
+82
+00:05:02,874 --> 00:05:04,810
+Ben: We've added a bell. It's deeply annoying.
+
+83
+00:05:05,425 --> 00:05:06,676
+Eli: Hey. Good to see you.
+
+84
+00:05:07,292 --> 00:05:09,966
+Nora: Hey. I can stay fifteen minutes, if that's okay.
+
+85
+00:05:10,582 --> 00:05:12,334
+Ben: That's long enough for the bell to get old.
+
+86
+00:05:12,949 --> 00:05:13,824
+Nora: Show me anyway.
+
+87
+00:05:20,910 --> 00:05:22,055
+Ben: Ready? Three, two, one.
+
+88
+00:05:22,670 --> 00:05:24,374
+Nora: Oh, the light actually turns.
+
+89
+00:05:24,990 --> 00:05:26,482
+Eli: Ben fixed it yesterday.
+
+90
+00:05:27,097 --> 00:05:28,512
+Ben: Don't sound so surprised.
+
+91
+00:05:29,128 --> 00:05:31,336
+Nora: I didn't know you could get the whole harbor to glow.
+
+92
+00:05:31,951 --> 00:05:34,292
+Ben: I didn't either. Hey, should we leave the room open?
+
+93
+00:05:34,908 --> 00:05:36,331
+Eli: Yeah. I'll stay for a bit.
+
+94
+00:05:40,910 --> 00:05:43,021
+Eli: Did you end up renaming the lighthouse?
+
+95
+00:05:43,796 --> 00:05:45,658
+Nora: I did. Look above the front door.
+
+96
+00:05:46,434 --> 00:05:48,866
+Eli: Oh. The Extremely Movable Lighthouse.
+
+97
+00:05:49,641 --> 00:05:51,390
+Nora: It's your fault for making me laugh.
