@@ -6,3 +6,7 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# CORD OS runtime data
+cord-data/
+__pycache__/
