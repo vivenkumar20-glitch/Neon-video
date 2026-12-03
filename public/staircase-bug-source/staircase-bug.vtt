@@ -1,0 +1,360 @@
+WEBVTT
+
+00:00:00.607 --> 00:00:04.740
+Watch the front foot. For one frame,
+the shoe vanishes into
+
+00:00:04.770 --> 00:00:08.536
+the staircase. The character doesn't
+fall, and the stair
+
+00:00:08.566 --> 00:00:12.353
+doesn't move. A second later,
+everything looks fine.
+
+00:00:13.049 --> 00:00:16.137
+You may have caught a moment like
+this in Grand Theft Auto
+
+00:00:16.167 --> 00:00:20.609
+Five. This is an original
+reconstruction, not a breakdown
+
+00:00:20.639 --> 00:00:24.682
+of Rockstar's engine. But it
+illustrates a real question.
+
+00:00:25.411 --> 00:00:28.300
+If the stair is solid, how can the
+foot go through?
+
+00:00:30.606 --> 00:00:33.968
+Picture a game character wearing an
+invisible suit shaped
+
+00:00:33.998 --> 00:00:38.247
+like a pill. The fabric jacket,
+trousers and shoes are what
+
+00:00:38.277 --> 00:00:42.248
+the renderer draws. But a separate
+capsule often decides
+
+00:00:42.278 --> 00:00:45.351
+whether the character fits through a
+doorway or bumps into
+
+00:00:45.381 --> 00:00:49.252
+a wall. Move the controller and the
+visible character comes
+
+00:00:49.282 --> 00:00:52.233
+along. Now play the walking
+animation.
+
+00:00:52.950 --> 00:00:55.436
+The shoe can swing right outside the
+capsule.
+
+00:00:56.108 --> 00:00:58.206
+They are attached, not identical.
+
+00:01:00.621 --> 00:01:03.865
+A capsule is a useful shape for a
+moving person.
+
+00:01:04.731 --> 00:01:08.700
+It looks the same when you turn it
+upright around its center,
+
+00:01:09.019 --> 00:01:13.304
+and its curved bottom is less likely
+to snag on little edges
+
+00:01:13.334 --> 00:01:18.149
+than a box. When you press forward,
+the controller can sweep
+
+00:01:18.179 --> 00:01:22.045
+that capsule through the space ahead
+and find an obstacle.
+
+00:01:22.856 --> 00:01:27.309
+It can stop, move along a wall, or
+try stepping up onto
+
+00:01:27.339 --> 00:01:28.083
+a low ledge.
+
+00:01:30.607 --> 00:01:33.067
+Here is one way a controller can
+climb.
+
+00:01:33.762 --> 00:01:35.638
+First, test a short move up.
+
+00:01:36.376 --> 00:01:37.747
+A ceiling might block it.
+
+00:01:38.485 --> 00:01:41.101
+Second, test forward from the raised
+position.
+
+00:01:41.839 --> 00:01:43.625
+A tall wall might still block it.
+
+00:01:44.374 --> 00:01:47.540
+Third, move down and look for a
+walkable surface.
+
+00:01:48.266 --> 00:01:51.702
+If the tests succeed, the capsule
+lands on the higher tread.
+
+00:01:52.428 --> 00:01:54.237
+Notice what we never measured.
+
+00:01:54.963 --> 00:01:58.163
+Neither foot was asked when or where
+it should land.
+
+00:02:00.610 --> 00:02:04.468
+A walk cycle was animated for a
+particular stride and rhythm.
+
+00:02:05.197 --> 00:02:08.039
+On flat ground, those poses line up
+well.
+
+00:02:08.742 --> 00:02:12.392
+But take that same stride toward an
+ugly little step.
+
+00:02:13.142 --> 00:02:16.446
+You reach the riser earlier than the
+swing foot clears it.
+
+00:02:17.219 --> 00:02:20.769
+Or the controller rises while the
+rear foot is still supposed
+
+00:02:20.799 --> 00:02:24.846
+to be planted. The character moves
+correctly by the controller's
+
+00:02:24.876 --> 00:02:28.283
+rules, but the picture tells a
+slightly different story.
+
+00:02:30.610 --> 00:02:33.219
+The animation can ask the world a
+question.
+
+00:02:33.971 --> 00:02:38.035
+Start above the expected foot
+position and cast a ray downward.
+
+00:02:38.784 --> 00:02:42.748
+Where does it hit? That point is a
+candidate for where the
+
+00:02:42.778 --> 00:02:46.591
+sole should rest. The direction the
+surface faces helps
+
+00:02:46.621 --> 00:02:48.607
+distinguish a floor from a wall.
+
+00:02:49.310 --> 00:02:53.389
+Near a stair edge, though, the heel
+and toe can end up over
+
+00:02:53.419 --> 00:02:57.602
+different treads. One ray only knows
+about its own tiny
+
+00:02:57.632 --> 00:02:58.175
+sample.
+
+00:03:00.613 --> 00:03:02.671
+Now we know where the foot should go.
+
+00:03:03.465 --> 00:03:05.535
+How do we bend the knee to get it
+there?
+
+00:03:06.315 --> 00:03:10.799
+That's inverse kinematics. In normal
+animation you rotate
+
+00:03:10.829 --> 00:03:14.156
+the hip and knee and see where the
+foot ends up.
+
+00:03:14.948 --> 00:03:17.616
+Here we give the solver the foot
+target first.
+
+00:03:18.384 --> 00:03:20.777
+The thigh and shin have fixed
+lengths.
+
+00:03:21.545 --> 00:03:23.794
+Their circles show the possible
+knees.
+
+00:03:24.586 --> 00:03:28.224
+Choose the bend direction, and the
+leg can reach the tread.
+
+00:03:30.610 --> 00:03:33.776
+Inverse kinematics doesn't give the
+character rubber legs.
+
+00:03:34.531 --> 00:03:38.079
+If the target is farther away than
+the thigh and shin together,
+
+00:03:38.334 --> 00:03:41.337
+the foot can't get there without
+something else moving.
+
+00:03:42.079 --> 00:03:45.499
+Bring the hips closer. Or pick a
+nearer step.
+
+00:03:46.252 --> 00:03:48.908
+Corrections must also fade in and
+out.
+
+00:03:49.649 --> 00:03:52.896
+Snap to every new surface hit and the
+knee jitters.
+
+00:03:53.626 --> 00:03:57.491
+Smooth too slowly and the shoe can
+lag behind a real change
+
+00:03:57.521 --> 00:03:58.136
+in height.
+
+00:04:00.611 --> 00:04:03.163
+Try walking without lifting a planted
+shoe.
+
+00:04:03.926 --> 00:04:07.524
+The body passes over it, but the shoe
+stays in one place
+
+00:04:07.554 --> 00:04:12.159
+until toe off. Animation systems can
+use a contact signal
+
+00:04:12.189 --> 00:04:14.904
+to lock the foot during that part of
+the stride.
+
+00:04:15.689 --> 00:04:17.854
+During the swing they let it move
+again.
+
+00:04:18.591 --> 00:04:22.447
+On an escalator or a platform, the
+foot should instead stay
+
+00:04:22.477 --> 00:04:26.526
+with the moving surface. Locking
+everything, all the time,
+
+00:04:26.585 --> 00:04:28.212
+would look just as wrong.
+
+00:04:30.599 --> 00:04:32.808
+Why not make every triangle feel
+solid?
+
+00:04:33.470 --> 00:04:36.856
+You can use detailed collision in
+some situations, especially
+
+00:04:36.886 --> 00:04:40.728
+on static scenery. But an animated
+person changes shape
+
+00:04:40.758 --> 00:04:44.722
+continuously. Detailed collision adds
+work, can snag on
+
+00:04:44.752 --> 00:04:47.652
+tiny features, and still doesn't tell
+the character what
+
+00:04:47.682 --> 00:04:51.331
+pose looks natural. A useful
+compromise is to move with
+
+00:04:51.361 --> 00:04:54.756
+a simple shape, then give important
+parts their own checks.
+
+00:04:55.396 --> 00:04:58.253
+A hand reaching for a railing may
+need its own target.
+
+00:05:00.610 --> 00:05:02.601
+Look at the two versions together.
+
+00:05:03.362 --> 00:05:06.703
+On the left, the capsule climbs and
+the walk cycle keeps
+
+00:05:06.733 --> 00:05:11.141
+its usual timing. On the right, the
+lead foot lifts earlier,
+
+00:05:11.290 --> 00:05:14.654
+the animation solves the knee, and
+the sole stays with the
+
+00:05:14.684 --> 00:05:18.750
+tread during contact. A ground probe
+alone can't guarantee
+
+00:05:18.780 --> 00:05:20.668
+the swinging toe clears a riser.
+
+00:05:21.415 --> 00:05:25.320
+On unusually tall steps a different
+stride, a special climbing
+
+00:05:25.350 --> 00:05:28.308
+animation, or a stop might make more
+sense.
+
+00:05:30.605 --> 00:05:34.177
+So a solid staircase and a clipping
+shoe aren't a contradiction.
+
+00:05:34.886 --> 00:05:37.549
+Collision answers where the character
+can go.
+
+00:05:38.278 --> 00:05:41.421
+Animation answers what the body
+should look like along the
+
+00:05:41.451 --> 00:05:45.601
+way. Contact makes a hand or a foot
+agree with the world
+
+00:05:45.631 --> 00:05:49.716
+at the right moment. Next time you
+see a tiny clipping glitch,
+
+00:05:49.898 --> 00:05:53.327
+watch the other foot. Is it planted
+or sliding?
+
+00:05:54.034 --> 00:05:58.196
+In that one step, you can see where
+those systems stop agreeing.
